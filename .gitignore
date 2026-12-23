@@ -1,0 +1,9 @@
+outputs/
+audio/voice/*.wav
+models/
+ComfyUI/
+*.mp4
+*.mov
+video/node_modules/
+video/out/
+video/public/audio/
